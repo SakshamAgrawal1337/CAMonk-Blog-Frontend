@@ -1,6 +1,6 @@
 import type { Blog, CreateBlogData } from "@/types/blog";
 
-const API_URL = import.meta.env.VITE_API_URL || "http://localhost:3001/blogs";
+const API_URL = import.meta.env.VITE_API_URL ;
 
 export const getBlogs = async (): Promise<Blog[]> => {
   const res = await fetch(API_URL);

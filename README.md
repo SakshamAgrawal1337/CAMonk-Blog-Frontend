@@ -15,7 +15,7 @@ Welcome to the CA Monk Blog Application assignment! This project tests your abil
 1. **Clone the repository**
    ```bash
    git clone <repository-url>
-   <!-- cd camonk-interview -->
+   
    cd Frontend-Interview
    ```
 
